@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the SinoKV-Drift dataset or codebase, please cite this work."
+title: "SinoKV-Drift: Large-Scale Mapping of Semantic Drift and False Friends in Sino-Korean and Sino-Vietnamese Cognates"
+type: dataset
+authors:
+  - family-names: "Nguyen"
+    given-names: "Thi Thanh Thuy"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+keywords:
+  - Sino-Korean
+  - Sino-Vietnamese
+  - semantic drift
+  - false friends
+  - distributional semantics
+  - multilingual embeddings
